@@ -28,14 +28,6 @@ const products = [
     inStock: true
   },
   {
-    name: "Women's Floral Dress",
-    price: 2199,
-    rating: 4.7,
-    desc: "Beautiful floral dress for parties and casual outings",
-    image: "https://images.unsplash.com/photo-1496747611176-843222e1e57c",
-    inStock: true
-  },
-  {
     name: "Premium Cotton T-Shirt",
     price: 899,
     rating: 4.4,
